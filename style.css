@@ -19,6 +19,7 @@
 
 html {
   scroll-behavior: smooth;
+  height: 100%;
 }
 
 body {
@@ -28,6 +29,8 @@ body {
   font-size: 16px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
+  height: 100%;
+  overflow: hidden;
 }
 
 a {
@@ -190,7 +193,7 @@ section {
 
 /* ===== ヒーロー ===== */
 .hero {
-  min-height: 100vh;
+  height: 100%;
   display: flex;
   align-items: center;
   padding: 80px 24px 60px;
@@ -638,5 +641,178 @@ footer {
   .footer-nav {
     flex-wrap: wrap;
     gap: 16px;
+  }
+}
+
+/* ===== フルページスワイプ ===== */
+#fullpage {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+#fullpage::-webkit-scrollbar {
+  display: none;
+}
+
+.fp-section {
+  height: 100vh;
+  scroll-snap-align: start;
+  overflow: hidden;
+  position: relative;
+  padding: 0;
+}
+
+/* About / Service / Works / Contact: 縦中央揃え */
+.fp-section.about,
+.fp-section.service,
+.fp-section.works,
+.fp-section.contact {
+  display: flex;
+  align-items: center;
+}
+
+.fp-section.about .container,
+.fp-section.service .container,
+.fp-section.works .container,
+.fp-section.contact .container {
+  width: 100%;
+  padding-top: 80px;
+  padding-bottom: 40px;
+}
+
+/* フルページ時のセクションヘッダー余白を縮小 */
+.fp-section .section-header {
+  margin-bottom: 40px;
+}
+
+/* フッターセクション */
+.footer-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-surface);
+}
+
+.footer-section footer {
+  width: 100%;
+  background: transparent;
+  border-top: 1px solid var(--border);
+  padding: 60px 0 32px;
+  border-bottom: none;
+}
+
+/* ===== サイドドットナビゲーション ===== */
+.fp-dots {
+  position: fixed;
+  right: 28px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.fp-dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+}
+
+.fp-dot.active {
+  background: var(--highlight);
+  border-color: var(--highlight);
+  transform: scale(1.6);
+  box-shadow: 0 0 10px rgba(200, 255, 0, 0.5);
+}
+
+.fp-dot:hover:not(.active) {
+  background: rgba(255, 255, 255, 0.4);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.fp-dot-label {
+  position: absolute;
+  right: calc(100% + 14px);
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent-dim);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  padding: 3px 8px;
+  border-radius: 3px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.fp-dot:hover .fp-dot-label {
+  opacity: 1;
+}
+
+/* スクロールプログレスバー */
+.fp-progress {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--highlight);
+  z-index: 150;
+  transition: width 0.5s ease;
+  box-shadow: 0 0 8px rgba(200, 255, 0, 0.4);
+}
+
+/* セクション番号インジケーター */
+.fp-counter {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 200;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--accent-dim);
+  font-family: 'Fira Code', monospace;
+}
+
+.fp-counter .current {
+  color: var(--highlight);
+  font-size: 14px;
+}
+
+/* ===== モバイル対応 ===== */
+@media (max-width: 640px) {
+  .fp-dots,
+  .fp-counter {
+    display: none;
+  }
+
+  .fp-section.about .container,
+  .fp-section.service .container,
+  .fp-section.works .container,
+  .fp-section.contact .container {
+    padding-top: 72px;
+    padding-bottom: 24px;
+  }
+
+  .fp-section .section-header {
+    margin-bottom: 28px;
   }
 }
