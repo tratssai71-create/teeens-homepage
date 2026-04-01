@@ -16,6 +16,7 @@
         <span class="logo-sub">株式会社</span>
       </div>
       <ul class="nav-links">
+        <li><a href="#hero">ホーム</a></li>
         <li><a href="#about">会社概要</a></li>
         <li><a href="#service">サービス</a></li>
         <li><a href="#works">実績</a></li>
@@ -24,31 +25,35 @@
     </nav>
   </header>
 
-  <!-- ヒーローセクション -->
-  <section class="hero">
-    <div class="hero-content">
-      <p class="hero-tag">Website Creation</p>
-      <h1 class="hero-title">
-        あなたのビジョンを<br>
-        <span class="accent">Webで実現する。</span>
-      </h1>
-      <p class="hero-desc">
-        株式会社TeeenSは、企業・個人のホームページ制作を専門とする会社です。<br>
-        デザインから開発・運用まで、ワンストップでサポートします。
-      </p>
-      <div class="hero-btns">
-        <a href="#contact" class="btn-primary">無料相談はこちら</a>
-        <a href="#works" class="btn-secondary">制作実績を見る</a>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="code-window">
-        <div class="window-bar">
-          <span class="dot red"></span>
-          <span class="dot yellow"></span>
-          <span class="dot green"></span>
+  <!-- フルページラッパー -->
+  <div id="fullpage">
+
+    <!-- Section 0: ヒーロー -->
+    <section class="fp-section" id="hero">
+      <div class="hero">
+        <div class="hero-content">
+          <p class="hero-tag">Website Creation</p>
+          <h1 class="hero-title">
+            あなたのビジョンを<br>
+            <span class="accent">Webで実現する。</span>
+          </h1>
+          <p class="hero-desc">
+            株式会社TeeenSは、企業・個人のホームページ制作を専門とする会社です。<br>
+            デザインから開発・運用まで、ワンストップでサポートします。
+          </p>
+          <div class="hero-btns">
+            <a href="#contact" class="btn-primary">無料相談はこちら</a>
+            <a href="#works" class="btn-secondary">制作実績を見る</a>
+          </div>
         </div>
-        <pre class="code-body"><code><span class="c-tag">&lt;section</span> <span class="c-attr">class</span>=<span class="c-str">"hero"</span><span class="c-tag">&gt;</span>
+        <div class="hero-visual">
+          <div class="code-window">
+            <div class="window-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <pre class="code-body"><code><span class="c-tag">&lt;section</span> <span class="c-attr">class</span>=<span class="c-str">"hero"</span><span class="c-tag">&gt;</span>
   <span class="c-tag">&lt;h1&gt;</span><span class="c-text">TeeenS</span><span class="c-tag">&lt;/h1&gt;</span>
   <span class="c-tag">&lt;p&gt;</span>
     <span class="c-text">ホームページ制作</span>
@@ -57,199 +62,237 @@
     <span class="c-text">お問い合わせ</span>
   <span class="c-tag">&lt;/a&gt;</span>
 <span class="c-tag">&lt;/section&gt;</span></code></pre>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 会社概要 -->
-  <section class="about" id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">About Us</span>
-        <h2>会社概要</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            株式会社TeeenSは、クライアントのビジネスに本当に貢献するホームページ制作を使命としています。
-            単なるデザインの提供にとどまらず、集客・ブランディング・ユーザー体験の観点から、
-            最適なWebサイトをご提案します。
-          </p>
-          <p>
-            小規模な企業サイトから大規模なコーポレートサイトまで、幅広いニーズに対応しています。
-          </p>
+    <!-- Section 1: 会社概要 -->
+    <section class="fp-section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">About Us</span>
+          <h2>会社概要</h2>
         </div>
-        <div class="about-table">
-          <table>
-            <tr>
-              <th>会社名</th>
-              <td>株式会社TeeenS</td>
-            </tr>
-            <tr>
-              <th>事業内容</th>
-              <td>ホームページ制作・Web制作全般</td>
-            </tr>
-            <tr>
-              <th>設立</th>
-              <td>2024年</td>
-            </tr>
-          </table>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              株式会社TeeenSは、クライアントのビジネスに本当に貢献するホームページ制作を使命としています。
+              単なるデザインの提供にとどまらず、集客・ブランディング・ユーザー体験の観点から、
+              最適なWebサイトをご提案します。
+            </p>
+            <p>
+              小規模な企業サイトから大規模なコーポレートサイトまで、幅広いニーズに対応しています。
+            </p>
+          </div>
+          <div class="about-table">
+            <table>
+              <tr>
+                <th>会社名</th>
+                <td>株式会社TeeenS</td>
+              </tr>
+              <tr>
+                <th>事業内容</th>
+                <td>ホームページ制作・Web制作全般</td>
+              </tr>
+              <tr>
+                <th>設立</th>
+                <td>2024年</td>
+              </tr>
+            </table>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- サービス -->
-  <section class="service" id="service">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Service</span>
-        <h2>サービス内容</h2>
+    <!-- Section 2: サービス -->
+    <section class="fp-section service" id="service">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Service</span>
+          <h2>サービス内容</h2>
+        </div>
+        <div class="service-grid">
+          <div class="service-card">
+            <div class="service-icon">01</div>
+            <h3>コーポレートサイト制作</h3>
+            <p>企業の顔となるホームページを、ブランディングを意識したデザインで制作します。</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">02</div>
+            <h3>LP・ランディングページ</h3>
+            <p>コンバージョンを最大化するランディングページを戦略的に設計・制作します。</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">03</div>
+            <h3>ECサイト構築</h3>
+            <p>使いやすく売れるオンラインショップを構築。決済システムの連携も対応します。</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">04</div>
+            <h3>サイトリニューアル</h3>
+            <p>既存サイトのデザイン・機能を現代的にアップデートし、集客力を強化します。</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">05</div>
+            <h3>SEO対策</h3>
+            <p>検索エンジンで上位表示されるよう、技術的SEOとコンテンツ最適化を実施します。</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">06</div>
+            <h3>保守・運用サポート</h3>
+            <p>制作後のサイト管理・更新・セキュリティ対応まで継続的にサポートします。</p>
+          </div>
+        </div>
       </div>
-      <div class="service-grid">
-        <div class="service-card">
-          <div class="service-icon">01</div>
-          <h3>コーポレートサイト制作</h3>
-          <p>企業の顔となるホームページを、ブランディングを意識したデザインで制作します。</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">02</div>
-          <h3>LP・ランディングページ</h3>
-          <p>コンバージョンを最大化するランディングページを戦略的に設計・制作します。</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">03</div>
-          <h3>ECサイト構築</h3>
-          <p>使いやすく売れるオンラインショップを構築。決済システムの連携も対応します。</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">04</div>
-          <h3>サイトリニューアル</h3>
-          <p>既存サイトのデザイン・機能を現代的にアップデートし、集客力を強化します。</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">05</div>
-          <h3>SEO対策</h3>
-          <p>検索エンジンで上位表示されるよう、技術的SEOとコンテンツ最適化を実施します。</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">06</div>
-          <h3>保守・運用サポート</h3>
-          <p>制作後のサイト管理・更新・セキュリティ対応まで継続的にサポートします。</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 制作実績 -->
-  <section class="works" id="works">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Works</span>
-        <h2>制作実績</h2>
-      </div>
-      <div class="works-grid">
-        <div class="work-card">
-          <div class="work-img">
-            <div class="work-placeholder">
-              <span>Corporate Site</span>
+    <!-- Section 3: 実績 -->
+    <section class="fp-section works" id="works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Works</span>
+          <h2>制作実績</h2>
+        </div>
+        <div class="works-grid">
+          <div class="work-card">
+            <div class="work-img">
+              <div class="work-placeholder">
+                <span>Corporate Site</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">コーポレート</span>
+              <h3>製造業 A社</h3>
+              <p>ブランドイメージの刷新と採用強化を目的としたリニューアル</p>
             </div>
           </div>
-          <div class="work-info">
-            <span class="work-tag">コーポレート</span>
-            <h3>製造業 A社</h3>
-            <p>ブランドイメージの刷新と採用強化を目的としたリニューアル</p>
-          </div>
-        </div>
-        <div class="work-card">
-          <div class="work-img">
-            <div class="work-placeholder">
-              <span>EC Site</span>
+          <div class="work-card">
+            <div class="work-img">
+              <div class="work-placeholder">
+                <span>EC Site</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">ECサイト</span>
+              <h3>アパレル B社</h3>
+              <p>UX改善により購入率150%向上を達成したECサイト構築</p>
             </div>
           </div>
-          <div class="work-info">
-            <span class="work-tag">ECサイト</span>
-            <h3>アパレル B社</h3>
-            <p>UX改善により購入率150%向上を達成したECサイト構築</p>
-          </div>
-        </div>
-        <div class="work-card">
-          <div class="work-img">
-            <div class="work-placeholder">
-              <span>Landing Page</span>
+          <div class="work-card">
+            <div class="work-img">
+              <div class="work-placeholder">
+                <span>Landing Page</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">LP</span>
+              <h3>コンサル C社</h3>
+              <p>問い合わせ数を3倍に伸ばした高コンバージョンLP</p>
             </div>
           </div>
-          <div class="work-info">
-            <span class="work-tag">LP</span>
-            <h3>コンサル C社</h3>
-            <p>問い合わせ数を3倍に伸ばした高コンバージョンLP</p>
-          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- お問い合わせ -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Contact</span>
-        <h2>お問い合わせ</h2>
-        <p class="section-desc">ホームページ制作のご相談・お見積りは無料です。<br>お気軽にお問い合わせください。</p>
+    <!-- Section 4: お問い合わせ -->
+    <section class="fp-section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Contact</span>
+          <h2>お問い合わせ</h2>
+          <p class="section-desc">ホームページ制作のご相談・お見積りは無料です。<br>お気軽にお問い合わせください。</p>
+        </div>
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">お名前 <span class="required">必須</span></label>
+              <input type="text" id="name" placeholder="山田 太郎">
+            </div>
+            <div class="form-group">
+              <label for="company">会社名</label>
+              <input type="text" id="company" placeholder="株式会社〇〇">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">メールアドレス <span class="required">必須</span></label>
+              <input type="email" id="email" placeholder="info@example.com">
+            </div>
+            <div class="form-group">
+              <label for="phone">電話番号</label>
+              <input type="tel" id="phone" placeholder="03-0000-0000">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
+            <textarea id="message" rows="4" placeholder="ご相談内容をご記入ください"></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn-primary">送信する</button>
+          </div>
+        </form>
       </div>
-      <form class="contact-form">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="name">お名前 <span class="required">必須</span></label>
-            <input type="text" id="name" placeholder="山田 太郎">
-          </div>
-          <div class="form-group">
-            <label for="company">会社名</label>
-            <input type="text" id="company" placeholder="株式会社〇〇">
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="email">メールアドレス <span class="required">必須</span></label>
-            <input type="email" id="email" placeholder="info@example.com">
-          </div>
-          <div class="form-group">
-            <label for="phone">電話番号</label>
-            <input type="tel" id="phone" placeholder="03-0000-0000">
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
-          <textarea id="message" rows="6" placeholder="ご相談内容をご記入ください"></textarea>
-        </div>
-        <div class="form-submit">
-          <button type="submit" class="btn-primary">送信する</button>
-        </div>
-      </form>
-    </div>
-  </section>
+    </section>
 
-  <!-- フッター -->
-  <footer>
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-logo">
-          <span class="logo-text">TeeenS</span>
-          <span class="logo-sub">株式会社</span>
-          <p class="footer-tagline">ホームページ制作のプロフェッショナル</p>
+    <!-- Section 5: フッター -->
+    <section class="fp-section footer-section" id="footer-section">
+      <footer>
+        <div class="container">
+          <div class="footer-inner">
+            <div class="footer-logo">
+              <span class="logo-text">TeeenS</span>
+              <span class="logo-sub">株式会社</span>
+              <p class="footer-tagline">ホームページ制作のプロフェッショナル</p>
+            </div>
+            <nav class="footer-nav">
+              <a href="#about">会社概要</a>
+              <a href="#service">サービス</a>
+              <a href="#works">実績</a>
+              <a href="#contact">お問い合わせ</a>
+            </nav>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2024 株式会社TeeenS. All Rights Reserved.</p>
+          </div>
         </div>
-        <nav class="footer-nav">
-          <a href="#about">会社概要</a>
-          <a href="#service">サービス</a>
-          <a href="#works">実績</a>
-          <a href="#contact">お問い合わせ</a>
-        </nav>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2024 株式会社TeeenS. All Rights Reserved.</p>
-      </div>
-    </div>
-  </footer>
+      </footer>
+    </section>
 
+  </div><!-- /#fullpage -->
+
+  <!-- プログレスバー -->
+  <div class="fp-progress"></div>
+
+  <!-- セクションカウンター -->
+  <div class="fp-counter">
+    <span class="current">01</span>
+    <span style="color:var(--border);margin:0 4px">/</span>
+    <span class="total">06</span>
+  </div>
+
+  <!-- サイドドットナビゲーション -->
+  <nav class="fp-dots" aria-label="ページナビゲーション">
+    <button class="fp-dot active" data-index="0" aria-label="ホーム">
+      <span class="fp-dot-label">Home</span>
+    </button>
+    <button class="fp-dot" data-index="1" aria-label="会社概要">
+      <span class="fp-dot-label">About</span>
+    </button>
+    <button class="fp-dot" data-index="2" aria-label="サービス">
+      <span class="fp-dot-label">Service</span>
+    </button>
+    <button class="fp-dot" data-index="3" aria-label="実績">
+      <span class="fp-dot-label">Works</span>
+    </button>
+    <button class="fp-dot" data-index="4" aria-label="お問い合わせ">
+      <span class="fp-dot-label">Contact</span>
+    </button>
+    <button class="fp-dot" data-index="5" aria-label="フッター">
+      <span class="fp-dot-label">Footer</span>
+    </button>
+  </nav>
+
+  <script src="main.js"></script>
 </body>
 </html>
